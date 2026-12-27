@@ -1,0 +1,31 @@
+{
+  "trained_at": "2026-11-24T20:48:23",
+  "dataset_rows": 1500,
+  "at_risk_rate": 0.445,
+  "best_model": "Logistic Regression",
+  "feature_importance": {
+    "attendance_rate": -0.332,
+    "cat_avg": -0.589,
+    "assignment_avg": -0.325,
+    "prev_gpa": -0.454,
+    "study_hours": -0.463,
+    "units_failed": 0.686
+  },
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.79,
+      "precision": 0.812,
+      "recall": 0.684,
+      "f1": 0.743,
+      "roc_auc": 0.866,
+      "cv_f1": 0.76,
+      "confusion_matrix": {
+        "tn": 146,
+        "fp": 21,
+        "fn": 42,
+        "tp": 91
+      }
+    }
+  ]
+}
